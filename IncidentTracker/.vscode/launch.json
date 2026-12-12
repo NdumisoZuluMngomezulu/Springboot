@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-IncidentTracker<backend>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "za.co.incidenttracler.backend.IncidentTrackerApplication",
+            "projectName": "backend",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
